@@ -1,10 +1,10 @@
 # Prerequisite
 
-Download Raspbian image from https://www.raspberrypi.org/downloads/raspbian/ (I use Raspbian Buster Lite zip version, BanelaEtcher can write from zip)
+Download Raspbian image from [link](https://www.raspberrypi.org/downloads/raspbian/) (I use Raspbian Buster Lite zip version, BanelaEtcher can write from zip)
 
-Download BanelaEtcher for writing image to micro SD from https://www.balena.io/etcher/
+Download BanelaEtcher for writing image to micro SD from [link](https://www.balena.io/etcher/)
 
-Micro SD: I use Samsung 32GB with adapter link
+Micro SD: I use Samsung 32GB with adapter [link](https://www.amazon.co.uk/Samsung-32GB-Memory-Micro-Adapter/dp/B06XFSZGCC/ref=asc_df_B06XFSZGCC/?tag=googshopuk-21&linkCode=df0&hvadid=311159021512&hvpos=1o6&hvnetw=g&hvrand=10128662894325662004&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9045957&hvtargid=pla-319248166017&psc=1)
 
 
 # Install tools in your PC:
