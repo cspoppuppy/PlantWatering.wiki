@@ -1,4 +1,4 @@
-# Prerequisite
+### Prerequisite
 
 Download Raspbian image from [link](https://www.raspberrypi.org/downloads/raspbian/) (I used Raspbian Buster Lite zip version, BanelaEtcher can write from zip)
 
@@ -7,7 +7,7 @@ Download BanelaEtcher for writing image to micro SD from [link](https://www.bale
 Micro SD (Samsung 32GB with adapter) [link](https://www.amazon.co.uk/Samsung-32GB-Memory-Micro-Adapter/dp/B06XFSZGCC/ref=asc_df_B06XFSZGCC/?tag=googshopuk-21&linkCode=df0&hvadid=311159021512&hvpos=1o6&hvnetw=g&hvrand=10128662894325662004&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9045957&hvtargid=pla-319248166017&psc=1)
 
 
-# Install tools in your PC:
+### Install tools in your PC:
 
 [Putty (access Raspberry Pi headless using SSH)](https://www.putty.org/)
 
@@ -16,7 +16,7 @@ Micro SD (Samsung 32GB with adapter) [link](https://www.amazon.co.uk/Samsung-32G
 [Notepad++](https://notepad-plus-plus.org/downloads/)
 
 
-# Steps
+## Steps
 
 	1. Install operating system
 	
@@ -32,7 +32,7 @@ Micro SD (Samsung 32GB with adapter) [link](https://www.amazon.co.uk/Samsung-32G
 	Putty
 	
 	Login
-# 	
-# 	Setup wifi
-# 	
-# 	Update & upgrade
+	
+ 	Setup wifi
+ 	
+ 	Update & upgrade
