@@ -21,10 +21,12 @@ Micro SD (Samsung 32GB with adapter) [link](https://www.amazon.co.uk/Samsung-32G
 ### Install operating system
 	
 1. Plug SD card into computer (Win 10), use BanelaEtcher write Raspbian to micro SD
+
 2. Open micro SD, edit/add below files:
-	○ Open config.txt in Notepad++, at the end, type "dtoverlay=dwc2"
-	○ Open cmdline.txt in Notepad++, after "rootwait" (near the end), insert " modules-load=dwc2,g_ether"
-	○ Create new Text Document (right click -> New), rename as "ssh" and remove ".txt" file extension
+* Open config.txt in Notepad++, at the end, type "dtoverlay=dwc2"
+* Open cmdline.txt in Notepad++, after "rootwait" (near the end), insert " modules-load=dwc2,g_ether"
+* Create new Text Document (right click -> New), rename as "ssh" and remove ".txt" file extension
+
 3. Eject SD card, plug into Raspberry Pi Zero w, connect the micro USB  to computer using USB cable (non-OTG)
 	
 ### Access Pi
