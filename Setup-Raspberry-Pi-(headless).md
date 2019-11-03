@@ -18,21 +18,28 @@ Micro SD (Samsung 32GB with adapter) [link](https://www.amazon.co.uk/Samsung-32G
 
 ## Steps
 
-	1. Install operating system
+### Install operating system
 	
-	• Plug SD card into computer (Win 10), use BanelaEtcher write Raspbian to micro SD
-	• Open micro SD, edit/add below files:
-		○ Open config.txt in Notepad++, at the end, type "dtoverlay=dwc2"
-		○ Open cmdline.txt in Notepad++, after "rootwait" (near the end), insert " modules-load=dwc2,g_ether"
-		○ Create new Text Document (right click -> New), rename as "ssh" and remove ".txt" file extension
-	• Eject SD card, plug into Raspberry Pi Zero w, connect the micro USB  to computer using USB cable
+1. Plug SD card into computer (Win 10), use BanelaEtcher write Raspbian to micro SD
+2. Open micro SD, edit/add below files:
+	○ Open config.txt in Notepad++, at the end, type "dtoverlay=dwc2"
+	○ Open cmdline.txt in Notepad++, after "rootwait" (near the end), insert " modules-load=dwc2,g_ether"
+	○ Create new Text Document (right click -> New), rename as "ssh" and remove ".txt" file extension
+3. Eject SD card, plug into Raspberry Pi Zero w, connect the micro USB  to computer using USB cable (non-OTG)
 	
-	2. Access Pi
+### Access Pi
+
+**Login**
+1. Open Putty, enter Host Name "pi@raspberrypi.local", click button Open
+2. It will ask password for the pi, type "raspberry" + Enter
+3. Optional: for better practice, change password by type "passwd"+Enter, and follow the steps
 	
-	Putty
+**Connect to wifi**
+Type "sudo raspi-config" -> select Network Options -> Wifi, and follow the steps
 	
-	Login
-	
- 	Setup wifi
- 	
- 	Update & upgrade
+**Update system and drive**
+Run following command:
+"sudo apt update"
+"sudo apt upgrade"
+"sudo rpi-update"
+
