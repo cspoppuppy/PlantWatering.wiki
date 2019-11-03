@@ -16,8 +16,12 @@
 3. Turn switch on and off, and the water should be pumped/stopped accordingly
 4. Turn the switch off, and stop script running with Ctrl+C
 5. Amend the scheduled time by "sudo nano WaterPump.py", find the line of code:
-`schedule.every().day.at("09:00").do(ScheduledPump)`
-Change "09:00" to one or two minutes later than your current time, save the change with Ctrl X -> Y -> Enter
+
+   `schedule.every().day.at("09:00").do(ScheduledPump)`
+   
+   Change "09:00" to one or two minutes later than your current time
+   
+   Save the change with Ctrl X -> Y -> Enter
 6. Re-run the script with "sudo python3 WaterPump.py", wait to see the water pump works
 7. If all work fine, amend the schedule as you desired for your beloved plant, and save the change
 
