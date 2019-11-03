@@ -1,4 +1,4 @@
-Connect your hardware as below:
+Assemble your hardware as below:
 
 ![Circuit](https://github.com/cspoppuppy/PlantWatering/blob/master/Circuit.jpg)
 
